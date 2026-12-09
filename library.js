@@ -182,7 +182,7 @@ window.SCION={
    "Kami",
    2,
    3,
-   "Dever|Sinceridade",
+   "Sinceridade|Ação Correta",
    "Amaterasu:4,5,8;Tsukiyomi:2,6,4;Susano-O:0,9,10;Hachiman:5,8,10;Inari:0,2,6;Ama-no-Uzume:6,7,9;Sarutahiko:7,8,10;Takemikazuchi:1,5,10;Ebisu:3,6,9;Ōkuninushi:0,5,6;Bishamon:1,8,10;Benzaiten:0,7,8;Fukurokuju:2,7,8;Kisshōten:1,2,7;Hotei:1,6,8"
   ],
   [
@@ -203,7 +203,7 @@ window.SCION={
    "Devá",
    1,
    14,
-   "Dever|Liberdade",
+   "Dever|Consciência",
    "Shiva:3,7,8;Vishnu:1,7,9;Agni:1,6,8;Ganesha:1,6,8;Durga:1,3,10;Sarasvati:0,2,8;Kali:1,6,10;Karttikeya:5,8,10;Lakshmi:4,5,7;Parvati:0,7,9;Indra:1,5,10;Surya:2,5,8;Varuna:1,4,5;Yamaraja:4,5,6"
   ],
   [
